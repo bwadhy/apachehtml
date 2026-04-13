@@ -1,4 +1,3 @@
-
 # 🚀 Deploy de Servidor Web Apache em EC2 (AWS)
 
 Este projeto demonstra o provisionamento de uma instância EC2 na AWS com Amazon Linux e a configuração de um servidor web Apache servindo uma página HTML estática.
